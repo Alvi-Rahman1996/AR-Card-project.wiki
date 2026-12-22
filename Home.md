@@ -10,7 +10,7 @@ There are 3 models with their small animations. They follow rock-paper-scissors 
 A video showcase: 
 https://drive.google.com/file/d/1mocdlFCZe1Sh88NmhgN_NMYn2k7SDryb/view?usp=sharing
 
-Apk: https://drive.google.com/file/d/1mocdlFCZe1Sh88NmhgN_NMYn2k7SDryb/view?usp=sharing
+Apk: https://drive.google.com/file/d/1HUzVC-lXxWjCmB1Myv5vsHRzMhEznLG4/view?usp=sharing
 
 Note: If you do not have the actual physical copy of the cards, you can also use the picture of the cards, open that on a laptop or any device screen and check the app. A black-and-white print copy also works.
 
